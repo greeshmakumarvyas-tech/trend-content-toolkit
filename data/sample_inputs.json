@@ -1,0 +1,22 @@
+[
+  {
+    "topic": "AI workflow automation for small teams",
+    "comments": [
+      "Every tutorial is way too technical for non-developers",
+      "We tried Zapier + ChatGPT and it broke every time a client changed a field",
+      "I just want a simple template that saves me 2 hours a week"
+    ],
+    "ga4_sessions": 1420,
+    "ga4_engagement_rate": 0.68
+  },
+  {
+    "topic": "Short-form video hooks that stop the scroll",
+    "comments": [
+      "Everyone says 'stop doing this' and it feels super fake now",
+      "Showing the final result in the first 2 seconds worked way better for us",
+      "How do you keep retention high after the first 5 seconds?"
+    ],
+    "ga4_sessions": 2150,
+    "ga4_engagement_rate": 0.74
+  }
+]
